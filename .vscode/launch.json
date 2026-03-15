@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug C4 BMP-Main",
+            "type": "lldb",
+            "env": {
+                "ASAN_OPTIONS": "detect_leaks=0"
+            },
+            "request": "launch",
+            "program": "bmp-main",
+            "cwd": "${workspaceFolder}",
+            "stopOnEntry": false,
+            "preLaunchTask": "Build C4 BMP-Main"
+        }
+    ]
+}
+
